@@ -17,6 +17,11 @@ The objective of this project is to practise server-side programming with Node.j
 
 ```text
 bmi-calculator-nodejs/
+├── screenshots/
+    ├──screen1.png
+    ├──screen2.png
+    ├──screen3.png
+    ├──screen4.png
 ├── server.js
 ├── package.json
 ├── package-lock.json
